@@ -25,6 +25,22 @@
 
 This repository contains a collection of **custom components** developed for **Pega Constellation DX Component Builder**. The goal is to expand the native capabilities of the Pega platform, offering visual and functional components that can be reused across different applications.
 
+### Architecture
+
+```mermaid
+flowchart LR
+    Author[Component developer] --> Builder[Pega DX Component Builder]
+    Builder --> Components[React and TypeScript components]
+    Components --> Pega[Pega Constellation application]
+    Pega --> User[Application user]
+```
+
+### Trade-offs & next steps
+
+- Integration and publication require access to a compatible Pega environment; Storybook provides a separate component-development workflow.
+- Browser clipboard access depends on browser permissions and a secure context.
+- Further work could expand automated component and accessibility tests and document compatibility across Pega versions.
+
 ### 🎯 Project Goals
 
 - 🔧 **Extensibility**: Create components that don't exist natively in Pega
