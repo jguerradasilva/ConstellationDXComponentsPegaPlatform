@@ -917,7 +917,7 @@ Contributions are welcome! Follow these steps:
 
 ## 📄 License
 
-This project is licensed under the license specified in the `LICENSE` file.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ---
 

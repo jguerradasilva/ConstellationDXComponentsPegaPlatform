@@ -76,7 +76,7 @@
     "pega"
   ],
   "author": "",
-  "license": "Enter License",
+  "license": "MIT",
   "dependencies": {
     "@pega/cosmos-react-condition-builder": "^7.7.0",
     "@pega/cosmos-react-core": "^7.7.0",
